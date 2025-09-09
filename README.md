@@ -1,2 +1,3 @@
-# Student-Planner
-Student Planner
+ISAIAH FRIMPONG
+UEB3229422
+IT B
